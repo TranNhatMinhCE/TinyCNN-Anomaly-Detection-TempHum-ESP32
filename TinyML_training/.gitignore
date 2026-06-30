@@ -1,0 +1,46 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Test and type-checking caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/ 
+
+# Jupyter / notebook artifacts
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Local generated outputs
+*.out
+*.coverage
+.coverage
+htmlcov/
+
+# Optional: ignore local datasets and model artifacts if they are too large
+# data/
+# models/
